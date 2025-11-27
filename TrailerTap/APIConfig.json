@@ -1,0 +1,9 @@
+{
+    "tmdbBaseURL":"https://api.themoviedb.org",
+    "tmdbAPIKey":"0db249811c472dacafd820a78a21cb0a",
+    "youtubeBaseURL":"https://www.youtube.com/embed",
+    "youtubeAPIKey":"AIzaSyCTaLmz18vLrxoc7zRMG_SiqWqY_H7oheI",
+    "youtubeSearchURL":"https://www.googleapis.com/youtube/v3/search"
+}
+
+
